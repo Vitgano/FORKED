@@ -595,5 +595,20 @@ updateLanguage();
 
 </script>
 
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+<div class="cf-turnstile"
+     data-sitekey="0x4AAAAAAG34Mw07vEKZ9Rn8"
+     data-callback="onTurnstileSuccess">
+</div>
+
+<script>
+window.forkedTurnstileToken = "";
+
+window.onTurnstileSuccess = function(token) {
+  window.forkedTurnstileToken = token;
+};
+</script>
+  
 </body>
 </html>
